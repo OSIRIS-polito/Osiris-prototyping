@@ -51,6 +51,22 @@ Bevel gears & Servos aligned with the gripper axis. Not yet sized. & Alternative
 
 \paragraph{Worm gear sizing (rejected).} Module \SI{1.5}{mm}, single start, 20-tooth equivalent wheel (ratio 20), lead angle \ang{3.28}, worm pitch diameter \SI{26.2}{mm}, centre distance \SI{28.1}{mm}. For a hinge torque of \SI{0.684}{N.m} the estimated motor torque is \SI{0.19}{N.m}, with efficiency 0.18 computed for a friction coefficient of 0.25 (optimistic if friction is higher). The Lewis face width is about \SI{9.5}{mm}, assuming \SI{10}{MPa} allowable stress for PLA and a form factor of 0.32.
 
+\begin{figure}[h]
+\centering
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \includegraphics[width=\linewidth]{wormgearconcept.png}
+  \caption{Worm gear concept (rejected): the six drive units intersect each other.}
+  \label{fig:wormgear_interference}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \includegraphics[width=\linewidth]{wormgearproblem.png}
+  \caption{Detail of the interference between two adjacent units.}
+  \label{fig:wormgear_detail}
+\end{minipage}
+\end{figure}
+
 \paragraph{Belt drive (preliminary sizing).} GT2, \SI{2}{mm} pitch, 13 and 26 teeth (ratio 2), pitch diameters \SI{8.3}{mm} and \SI{16.6}{mm}, belt length \SI{150}{mm}, centre distance \SI{55.3}{mm}. For a hinge torque of \SI{0.342}{N.m} with safety factor 2 and efficiency 0.95, the belt effective tension is about \SI{83}{N} and the servo torque \SI{0.36}{N.m}. Printing both pulleys is being considered.
 \todo[inline]{check belt strength and width, printed tooth strength, 13-tooth pulley fit on the servo spline, shaft and bearing radial loads}
 
